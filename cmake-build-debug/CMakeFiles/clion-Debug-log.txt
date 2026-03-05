@@ -1,0 +1,1 @@
+CMakeLists.txt not found in C:\Users\mofemsi27\CLionProjects\basicIntro Select CMakeLists.txt
